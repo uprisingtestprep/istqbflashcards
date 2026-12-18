@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Test objective: what is it?",
+  "back": "A reason for testing in a given context, such as finding defects, building confidence or verifying requirements."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Debugging",
+  "back": "The development activity of reproducing a failure, diagnosing its cause and fixing the defect."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Testing vs debugging",
+  "back": "Testing triggers failures or finds defects. Debugging finds, analyzes and removes the cause of a failure."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Error (mistake)",
+  "back": "A human action that produces an incorrect result and may introduce a defect."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Defect (bug, fault)",
+  "back": "An imperfection or flaw in a work product, such as code or a requirement, that can cause a failure."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Failure",
+  "back": "An event in which a component or system does not perform a required function within specified limits."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Chain from error to failure",
+  "back": "A person makes an error, the error introduces a defect in a work product, and running the defect can cause a failure."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Does a defect always cause a failure?",
+  "back": "No. A failure occurs only if the faulty code is executed under conditions that trigger it."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Root cause",
+  "back": "The earliest action or condition that contributed to creating a defect."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Purpose of root cause analysis",
+  "back": "To reduce the occurrence of similar defects by improving the processes that created them."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Typical reasons people introduce defects",
+  "back": "Time pressure, human fallibility, miscommunication, complex code or infrastructure and new technologies."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Can failures occur without a code defect?",
+  "back": "Yes. Environmental conditions such as radiation, magnetism, electronic fields or pollution can cause failures."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "False positive",
+  "back": "A test result reporting a failure although no defect exists in the test object."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "False negative",
+  "back": "A test result reporting no failure although a defect exists in the test object."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Quality assurance (QA)",
+  "back": "A process-oriented, preventive set of activities that aims at making sure proper processes are followed."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Quality control",
+  "back": "A product-oriented, corrective set of activities, including testing, that aims at detecting problems in the product."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Quality management",
+  "back": "The activities that direct and control an organization regarding quality, including QA and quality control."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Verification",
+  "back": "Confirming that the test object meets its specified requirements."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Validation",
+  "back": "Confirming that the test object works as the stakeholders expect in its intended use."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Confirmation testing",
+  "back": "Re-running a test that failed to check whether the fix removed the failure."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Which typical objective cannot be fully reached by testing?",
+  "back": "Proving that no defects remain. Testing shows the presence of defects, not their absence."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Typical test objectives (name four)",
+  "back": "Evaluating work products, triggering failures, ensuring coverage, reducing risk, verifying requirements, building confidence."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Test objective of acceptance testing",
+  "back": "Building confidence, validating that the system works as expected and informing stakeholders about release risk."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Test objective of component testing",
+  "back": "Finding failures early, preventing defects from spreading to higher levels and increasing code coverage."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Test object",
+  "back": "The component or system to be tested."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "How does early tester involvement help?",
+  "back": "It reduces the risk of incorrect or untestable functionality by finding ambiguities in requirements and stories early."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Is reviewing a requirement document testing?",
+  "back": "Yes. Testing includes static testing, such as reviewing work products, as well as dynamic testing."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Where can defects occur?",
+  "back": "In any work product: requirements, designs, code, test cases and documentation."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Why are early defects cheaper to fix?",
+  "back": "Less work is built on top of them, so less rework is needed when they are found."
+ },
+ {
+  "domain": "ch1_testbegriffe_ziele",
+  "front": "Who normally performs debugging?",
+  "back": "Developers. Testers report failures with reproduction steps, and developers diagnose and fix the cause."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What does the principle \"testing shows the presence of defects, not their absence\" state?",
+  "back": "Testing can show defects exist but cannot prove there are none, even if no defects are found."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "Why is exhaustive testing impossible?",
+  "back": "Testing all combinations of inputs and preconditions is infeasible except in trivial cases."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What is used instead of exhaustive testing?",
+  "back": "Test techniques, test case prioritization and risk-based testing."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What does \"early testing saves time and money\" mean?",
+  "back": "Defects removed early do not cause defects in derived work products, and fixing costs less."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What is shift left?",
+  "back": "Moving testing activities earlier in the life cycle, for example reviewing requirements before coding."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What does \"defects cluster together\" mean?",
+  "back": "A small number of components usually contain most defects or cause most operational failures."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "How are defect clusters used in testing?",
+  "back": "As input to risk-based testing and for deciding where to focus test effort."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What does \"tests wear out\" mean?",
+  "back": "Repeating the same tests makes them less effective at finding new defects."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What is another name for the principle that tests wear out?",
+  "back": "The pesticide paradox."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "How can the pesticide paradox be countered?",
+  "back": "Modify tests and test data and write new tests."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "When is repeating the same tests beneficial?",
+  "back": "In cases such as automated regression testing, where the aim is to detect unwanted side effects."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What does \"testing is context dependent\" mean?",
+  "back": "There is no single universally applicable approach; testing differs by context, such as risk or life cycle."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "Give two contexts that need different testing approaches.",
+  "back": "A safety-critical system and an e-commerce site, or an agile and a sequential project."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "What is the absence-of-defects fallacy?",
+  "back": "Expecting that verifying requirements and fixing all defects ensures a successful system, though it may not meet needs."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "Which activity complements verification to avoid the absence-of-defects fallacy?",
+  "back": "Validation, checking that the system meets users' needs and business goals."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "How many testing principles does the CTFL v4.0 syllabus list?",
+  "back": "Seven."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "List the seven testing principles in short form.",
+  "back": "Presence not absence of defects, exhaustive testing impossible, early testing, defect clustering, tests wear out, context dependence, absence-of-defects fallacy."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "A suite finds no new defects after many identical runs. Which principle applies?",
+  "back": "Tests wear out (the pesticide paradox)."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "70 percent of defects sit in one module. Which principle applies?",
+  "back": "Defects cluster together."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "A system meets its spec but users reject it. Which principle applies?",
+  "back": "The absence-of-defects fallacy."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "Which principle justifies risk-based testing?",
+  "back": "Exhaustive testing is impossible, so effort is prioritized by risk."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "Which principle supports involving testers in requirement reviews?",
+  "back": "Early testing saves time and money."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "Can passing all tests prove the software is correct?",
+  "back": "No, testing reduces the probability of undiscovered defects but cannot prove correctness."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "How many combinations do three inputs with 100 values each have?",
+  "back": "1,000,000 (100 x 100 x 100), which is why exhaustive testing is not practical."
+ },
+ {
+  "domain": "ch1_sieben_prinzipien",
+  "front": "Why do a pacemaker and a mobile game need different testing?",
+  "back": "Testing is context dependent: risk, regulation and rigor differ."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test analysis: what question does it answer?",
+  "back": "What to test: the test basis is analyzed to identify testable features, define and prioritize test conditions and assess risks."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test design: what question does it answer?",
+  "back": "How to test: test conditions are elaborated into test cases, coverage items, test data requirements and environment needs."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Name the seven test process activities.",
+  "back": "Test planning, test monitoring and control, test analysis, test design, test implementation, test execution and test completion."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "What is test implementation?",
+  "back": "Creating or acquiring the testware needed for execution, such as test procedures, scripts, suites, data and the execution schedule, and building the environment."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "What happens in test execution?",
+  "back": "Tests are run according to the schedule, actual and expected results are compared, anomalies are analyzed, defects reported and results logged."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "What happens in test completion?",
+  "back": "Data from finished activities is consolidated: defects are closed or turned into change requests, a completion report is made, testware is archived and lessons are learned."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test monitoring versus test control",
+  "back": "Monitoring compares actual progress with the plan using metrics. Control takes corrective actions to meet the objectives."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Typical work product of test planning",
+  "back": "The test plan, describing objectives, approach, resources, criteria and schedule."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Typical work products of test analysis",
+  "back": "Prioritized test conditions and defect reports about defects found in the test basis."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Typical work products of test design",
+  "back": "Prioritized test cases, test charters, coverage items, test data requirements and test environment requirements."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Typical work products of test implementation",
+  "back": "Test procedures, automated test scripts, test suites, test data, the test execution schedule and environment elements."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Typical work products of test execution",
+  "back": "Test logs and defect reports."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Typical work products of test completion",
+  "back": "The test completion report, action items for improvement, change requests and finalized testware."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test basis",
+  "back": "The body of knowledge used as the foundation for analysis and design, such as requirements, user stories, design information, code and risk analysis reports."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test condition",
+  "back": "A testable aspect of a component or system identified as a basis for testing."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Coverage item",
+  "back": "An attribute derived from one or more test conditions, used to measure coverage achieved by tests."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test procedure",
+  "back": "A sequence of test cases in execution order, with actions to set preconditions and any wrap-up activities."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test suite",
+  "back": "A set of test scripts or test procedures to be executed in a specific test run."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test charter",
+  "back": "Documentation of the test objectives to be achieved during a time-boxed test session, used in exploratory testing."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test log",
+  "back": "A chronological record of relevant details of test execution, such as cases run, versions and results."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "What is traceability in testing?",
+  "back": "The links between test basis, test conditions, test cases, test results and defect reports, in both directions."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Name three benefits of traceability.",
+  "back": "Coverage evaluation, impact analysis of changes, and making progress and results understandable to stakeholders; it also supports audits and governance."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "How does traceability support impact analysis?",
+  "back": "From a changed requirement, the linked cases can be found so they can be updated or rerun."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Test management role: main focus",
+  "back": "Overall responsibility for the test process and team, mainly planning, monitoring and control, and completion."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Testing role: main focus",
+  "back": "The engineering aspects of testing: analysis, design, implementation and execution."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Can one person hold both test roles?",
+  "back": "Yes. The roles are sets of responsibilities, and one person may take both depending on context."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "List generic skills of a good tester.",
+  "back": "Testing knowledge, thoroughness, curiosity, attention to detail, methodical work, good communication, active listening, team play, analytical and critical thinking, creativity, technical and domain knowledge."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Why do testers need good communication skills?",
+  "back": "They must report facts about failures constructively, explain test information to different audiences and collaborate without blaming the author."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Whole-team approach",
+  "back": "Any team member with the needed skills can perform any task, and everyone shares responsibility for quality, supported by close collaboration."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Benefit of the whole-team approach",
+  "back": "Better communication and team synergy, a wider skill set and shared ownership of quality."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Limit of the whole-team approach",
+  "back": "It may be unsuitable in some contexts, such as safety-critical systems that need a high level of independence of testing."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Independence of testing: levels (low to high)",
+  "back": "Author, colleague from the same team, tester from another team or unit, tester from another organization."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Benefit of independent testing",
+  "back": "Different backgrounds, perspectives and biases help to find different failures and to verify stakeholders' assumptions."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Drawbacks of independent testing",
+  "back": "Isolation from the team, delayed feedback, possible conflict, and developers losing a sense of responsibility for quality."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Why are authors poor testers of their own work?",
+  "back": "Cognitive bias leads authors to confirm their own assumptions, so others often find defects the author overlooks."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Testing versus quality assurance",
+  "back": "Testing is a form of quality control (product-oriented, finds defects). QA is process-oriented and aims to prevent defects by applying processes correctly."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Context factors that shape a test process",
+  "back": "SDLC model and methods, test levels and types, product and project risks, business domain, operational constraints, organizational policies and required standards."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "How does a safety regulation affect testing?",
+  "back": "It raises the need for formal documentation, traceability and often independence of testing."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Are the test activities strictly sequential?",
+  "back": "They are logically sequential but may overlap, be combined or repeat in iterations, depending on the context."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Exit criteria versus entry criteria",
+  "back": "Exit criteria define when an activity can be declared complete. Entry criteria define when an activity may start."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "What is exploratory session documentation tied to?",
+  "back": "The test charter: the session report records what was explored, the findings and the defects found."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Purpose of a test progress report",
+  "back": "To communicate test status and metrics to stakeholders during the work and support decisions and control."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Role of domain knowledge for testers",
+  "back": "It helps testers understand users' needs and recognize behavior that does not fit the business purpose."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "What should a tester do with a vague requirement?",
+  "back": "Challenge it with critical thinking and ask for clarification, ideally with measurable criteria, and report ambiguity as a defect in the test basis."
+ },
+ {
+  "domain": "ch1_testaktivitaeten_rollen",
+  "front": "Can test analysis find defects?",
+  "back": "Yes. Evaluating the test basis can reveal ambiguities, contradictions and omissions, which are reported as defects."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Name typical sequential life cycle models.",
+  "back": "Waterfall and V-model."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Test activities in a sequential model?",
+  "back": "Dynamic testing mostly follows the implementation phase, so defects from early phases tend to be found late."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "V-model idea for testing.",
+  "back": "Each development phase is matched by a test level, and test design for a level can start in the matching phase."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "What is an incremental model?",
+  "back": "The system is built and delivered in successive pieces, each adding functionality to the previous ones."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Why is regression testing vital in iterative and incremental models?",
+  "back": "Each iteration changes or adds functionality, so earlier behavior may break."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Roles in Scrum.",
+  "back": "Product owner, Scrum master and developers (testers belong to the developers)."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Typical Scrum iteration length.",
+  "back": "A fixed time-box of usually one to four weeks."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "What characterizes Kanban?",
+  "back": "Visual board, continuous flow and limits on work in progress, with no fixed iterations."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Four good testing practices across all life cycles.",
+  "back": "A test activity for every development activity, specific objectives for each test level, test analysis and design starting during development, and testers reviewing drafts early."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "What is TDD?",
+  "back": "Test-driven development: write a failing automated test, write code to pass it, then refactor."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "What is ATDD?",
+  "back": "Acceptance test-driven development: acceptance tests are derived from acceptance criteria by business, developers and testers before implementation."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "What is BDD?",
+  "back": "Behavior-driven development: expected behavior is written in natural language such as Given/When/Then, and tools turn it into automated tests."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "What are the three amigos?",
+  "back": "The business, development and testing perspectives that clarify a user story before implementation."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "What is continuous integration?",
+  "back": "Developers merge changes frequently, and each merge triggers a build and automated tests."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Continuous delivery in one line.",
+  "back": "Each successful build is kept ready for release through an automated pipeline."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Benefits of DevOps for testing.",
+  "back": "Fast feedback on quality, automated checks in CI/CD, shift-left of testing and more stable environments."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Risks of DevOps for testing.",
+  "back": "Effort to set up and maintain the pipeline and automation, and the continued need for manual tests."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Define shift-left.",
+  "back": "Performing test activities earlier in the life cycle, for example reviews, early test design and tests before code."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Does shift-left cost nothing?",
+  "back": "No. It may bring extra training, effort or cost early on, but is expected to save effort and cost later."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Name two examples of shift-left.",
+  "back": "Reviewing the specification before development and writing component tests before the code, or running automated checks on each commit."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "What is a retrospective?",
+  "back": "A meeting at the end of a project or iteration where the team reflects on what went well and what to improve."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Typical benefits of retrospectives for testing.",
+  "back": "Improved test effectiveness and efficiency, better testability, team bonding and learning, and agreed improvement actions."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Whole-team approach in one line.",
+  "back": "Quality is a shared responsibility of everybody on the team, with testers also coaching others in testing."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Why do testers join story refinement?",
+  "back": "To improve testability and spot ambiguities in acceptance criteria before development starts."
+ },
+ {
+  "domain": "ch2_sdlc_ansaetze",
+  "front": "Which life cycle factor shapes test documentation?",
+  "back": "The chosen model and its scope: Agile favors lightweight documents and conversation, sequential models more formal documentation."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Component testing: focus and who usually does it?",
+  "back": "Tests individual components in isolation, often with stubs and drivers. Usually performed by developers in the development environment."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Component integration testing: focus?",
+  "back": "Interfaces and interactions between components. Approaches include big-bang, top-down and bottom-up integration."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "System testing: focus?",
+  "back": "Behavior and capabilities of the whole system, including end-to-end tasks and non-functional behavior, ideally in a production-like environment."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "System integration testing: focus?",
+  "back": "Interfaces between the system under test and other systems or external services."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Acceptance testing: main objective?",
+  "back": "Establishing confidence that the system can be used as intended, validating readiness for deployment and for use by the intended users."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "What is user acceptance testing (UAT)?",
+  "back": "Acceptance testing by intended users, which validates that the system fits their business needs and workflows."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "What is operational acceptance testing (OAT)?",
+  "back": "Acceptance testing by operations staff covering backup and restore, installation, upgrade, maintenance, user management and security checks."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Contractual acceptance testing vs regulatory acceptance testing?",
+  "back": "Contractual is performed against criteria written into a contract. Regulatory is performed against laws, regulations or mandatory standards."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Alpha testing vs beta testing?",
+  "back": "Alpha is performed at the developer's site by people outside the development team. Beta is performed by customers or users at their own sites."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Typical test basis for component testing?",
+  "back": "Detailed design, code, data models and component specifications."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Typical test basis for system testing?",
+  "back": "System and software requirements, use cases, user stories, state diagrams and manuals."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Typical test basis for acceptance testing?",
+  "back": "Business processes, user requirements, regulations, contracts, use cases and installation procedures."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Big-bang integration: main drawback?",
+  "back": "All parts are combined at once, so isolating the cause of a failure is hard."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Stub vs driver?",
+  "back": "A stub replaces a component called by the test object. A driver calls the test object in place of a missing caller."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "What is functional testing?",
+  "back": "Testing of what the system should do, evaluating functions and their correctness, completeness and appropriateness."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "What is non-functional testing?",
+  "back": "Testing of quality characteristics other than functional suitability, such as performance efficiency, usability, reliability, security, compatibility, maintainability and portability."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Black-box testing: basis for tests?",
+  "back": "Specified behavior such as requirements, models and user stories, without using the internal structure."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "White-box testing: basis for tests?",
+  "back": "The internal structure of the test object, such as code, architecture, workflows and data flows."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Confirmation testing: definition?",
+  "back": "Re-running failed tests, or new tests, after a fix to confirm the defect has been removed."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Regression testing: definition?",
+  "back": "Testing to confirm that a change has not caused adverse effects in parts of the software that were not changed."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Why are regression tests candidates for automation?",
+  "back": "They are executed many times and their content changes slowly, so automation saves effort."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Can test types be applied at any test level?",
+  "back": "Yes. Functional, non-functional, black-box, white-box, confirmation and regression testing can occur at every level."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Which quality characteristic does a response-time test evaluate?",
+  "back": "Performance efficiency, a non-functional characteristic."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Typical defect in component integration testing?",
+  "back": "Incorrect data, incorrect sequencing or timing of calls, interface mismatch or wrong assumptions about units."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Typical defect in system testing?",
+  "back": "Incorrect calculations, wrong control or data flow, failure of end-to-end tasks or failure in the production environment."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Typical defect in acceptance testing?",
+  "back": "Workflows do not meet business needs, business rules are wrong, or contractual, regulatory or non-functional requirements are not met."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Should the system test environment resemble production?",
+  "back": "Yes. It should correspond to the target or production environment as closely as possible."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "What does impact analysis help with in regression testing?",
+  "back": "It identifies which parts are affected by a change, so relevant regression tests can be selected."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Can acceptance testing happen before system testing?",
+  "back": "Yes. For example, off-the-shelf software may be accepted at installation, and a small enhancement may be accepted before system testing."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Which tests find problems at customer sites that the vendor cannot reproduce?",
+  "back": "Beta tests, because they run in real environments owned by users."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Name the five test levels in the CTFL syllabus.",
+  "back": "Component, component integration, system, system integration and acceptance testing."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "What is functional coverage?",
+  "back": "The extent to which specified functionality has been exercised by tests, for example features tested divided by features specified."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "Which test level is closest to the code and fastest to run?",
+  "back": "Component testing, because small isolated units run quickly and automatically."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "What are the typical test objects of component testing?",
+  "back": "Components, units, modules, code, classes, data structures and database modules."
+ },
+ {
+  "domain": "ch2_teststufen_testarten",
+  "front": "What is the purpose of confirmation testing compared with retesting at acceptance level?",
+  "back": "Confirmation checks that a specific defect fix works. Acceptance testing checks readiness for use. They are different objectives."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What is maintenance testing?",
+  "back": "Testing of an existing operational system after it has been modified, migrated or retired."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What are the three triggers of maintenance testing?",
+  "back": "Modification, migration and retirement."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "Name examples of modifications.",
+  "back": "Planned enhancements, corrective and emergency changes, operational environment changes, upgrades of off-the-shelf software and patches for vulnerabilities."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What triggers maintenance testing after a migration?",
+  "back": "Moving the system from one platform or environment to another."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What should migration testing cover?",
+  "back": "Operational tests of the new environment, tests of the changed software and, if data is moved, data conversion tests."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What can maintenance testing involve for a retired system?",
+  "back": "Testing data migration and archiving, and restore and retrieval procedures for the retention period."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What is impact analysis?",
+  "back": "An evaluation of a change to identify its intended and possible side effects and the parts of the system and tests that are affected."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "When can impact analysis be done?",
+  "back": "Before the change, to help decide whether to make it, and while planning how to test it."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What makes impact analysis difficult?",
+  "back": "Out-of-date or missing specifications, missing or undocumented tests, lack of traceability, weak tool support and lack of system knowledge."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What determines the scope of maintenance testing?",
+  "back": "The risk of the change, the size of the existing system and the size of the change."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "Why is regression testing important in maintenance testing?",
+  "back": "A change can break unchanged functions, so existing behaviour has to be rechecked."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "What is confirmation testing in a maintenance release?",
+  "back": "Repeating the failing tests after a fix to confirm that the defect is corrected."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "How is a hot fix treated in maintenance testing?",
+  "back": "As an emergency modification. Testing is scaled by risk and impact because time is short."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "Why do automated regression tests help maintenance?",
+  "back": "They are cheap to repeat for every release, which keeps retesting affordable."
+ },
+ {
+  "domain": "ch2_wartungstest",
+  "front": "How does traceability help impact analysis?",
+  "back": "It links changed items to related requirements and tests, so the affected tests can be found."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "What is static testing?",
+  "back": "Testing that examines work products without executing the software, through reviews or tool-based static analysis."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "What are the two main types of static testing?",
+  "back": "Reviews and static analysis."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "What is dynamic testing?",
+  "back": "Testing that executes the test object and observes its behaviour to find failures."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Does static testing find defects or failures?",
+  "back": "Defects, directly. No code runs, so no failure occurs."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Name some work products that static testing can examine.",
+  "back": "Requirements, user stories, architecture and design documents, source code, test plans, test cases, contracts and web pages."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Which work products are poor candidates for static testing?",
+  "back": "Those hard for people to read or not allowed to be analysed by tools, for example third-party executable code with legal restrictions."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Why is early static testing cost-effective?",
+  "back": "Defects in requirements and designs are found before they spread to later work products, so they are cheaper to correct."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Give typical requirement defects found by reviews.",
+  "back": "Inconsistencies, ambiguities, contradictions, omissions, inaccuracies and duplications."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Give typical coding defects found by static analysis.",
+  "back": "Variables with undefined values, variables never used, unreachable code and duplicated code."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Give typical design defects found by static testing.",
+  "back": "Inefficient algorithms or database structures, high coupling and low cohesion."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Which interface defect can static testing find?",
+  "back": "Mismatched interface specifications such as different units of measure."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Which security defect can static analysis find?",
+  "back": "Weaknesses such as buffer overflows caused by unchecked lengths."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "How can static testing show gaps in test coverage?",
+  "back": "By comparing the test basis with the tests, a reviewer sees acceptance criteria that have no test."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Which defects are easier to find with dynamic testing?",
+  "back": "Those that depend on runtime behaviour, such as performance problems, timing issues and memory leaks."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "How do static and dynamic testing relate?",
+  "back": "They find different types of defects and therefore complement each other."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Which quality characteristic can static analysis help to evaluate?",
+  "back": "Maintainability, for example through complexity metrics and code structure."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Which quality characteristic is better evaluated dynamically than statically?",
+  "back": "Performance efficiency, such as response time under load."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Does static testing need executable software?",
+  "back": "No. It can start as soon as work products exist, even before any code runs."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "How does static testing improve communication?",
+  "back": "People with different roles examine the same work product and reach a shared understanding."
+ },
+ {
+  "domain": "ch3_statischer_test",
+  "front": "Why should testers join reviews of user stories?",
+  "back": "They give early feedback on testability, find unclear criteria and can start test analysis sooner."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What are the five main activities of the review process, in order?",
+  "back": "Planning, initiate review, individual review, communication and analysis, fixing and reporting."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Which review role decides what is reviewed and provides staff and time?",
+  "back": "The manager."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Which review role creates the work product and fixes it after the review?",
+  "back": "The author."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What does the moderator (facilitator) do in a review?",
+  "back": "Ensures effective running of review meetings, including mediation, time management and a safe environment."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What does the scribe (recorder) do in a review?",
+  "back": "Collates potential defects from individual review and records new defects, open points and decisions from the meeting."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What does the review leader do?",
+  "back": "Takes overall responsibility for the review, such as deciding who is involved and when and where it takes place."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Who can act as a reviewer?",
+  "back": "Someone working on the project, a subject matter expert or another stakeholder who performs the review."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What happens in the planning activity of a review?",
+  "back": "Scope, purpose, work product, quality characteristics and exit criteria are defined, and effort and timeframe are estimated."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What happens in the initiate review activity?",
+  "back": "The work product is distributed, and scope, objectives, process and roles are explained and questions answered."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What happens in individual review?",
+  "back": "Each reviewer examines the work product alone and notes potential defects, recommendations and questions."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What happens in communication and analysis?",
+  "back": "Potential defects are communicated, analyzed, prioritized and assigned an owner and status, and findings are evaluated against exit criteria."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What happens in fixing and reporting?",
+  "back": "Defects are reported and fixed, status is recorded, metrics are gathered and the work product is accepted when exit criteria are met."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Which review type has no defined process and no required documented output?",
+  "back": "Informal review."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Who usually leads a walkthrough?",
+  "back": "The author."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Name typical objectives of a walkthrough.",
+  "back": "Evaluating quality, educating reviewers, gaining consensus, generating new ideas and detecting anomalies."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Who performs and who leads a technical review?",
+  "back": "Technically qualified reviewers perform it, and a trained moderator who is not the author leads it."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "In a technical review, which is required and which is optional?",
+  "back": "Individual review is required; the review meeting is optional."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Which review type is the most formal?",
+  "back": "Inspection."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What are the primary objectives of an inspection?",
+  "back": "Detecting the maximum number of anomalies, evaluating quality, educating reviewers and helping authors improve."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Which roles can the author not take in an inspection?",
+  "back": "Review leader and scribe."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What is an ad hoc review?",
+  "back": "A review technique with little or no guidance, which relies on reviewer skill and may produce duplicate findings."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What is a checklist-based review?",
+  "back": "A systematic technique in which reviewers use a checklist of typical defects from past experience."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What is perspective-based reading?",
+  "back": "A technique in which reviewers take different stakeholder viewpoints, such as end user, designer or tester."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What is role-based review?",
+  "back": "A technique that evaluates the work product from the viewpoint of individual stakeholder roles, such as particular user types."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What do scenarios and dry runs involve?",
+  "back": "Reviewers receive structured guidelines for reading the work product and perform dry runs based on expected usage."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Name three organizational success factors for reviews.",
+  "back": "Clear objectives and measurable exit criteria, a suitable review type and technique, and management support."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Why should large work products be divided during review?",
+  "back": "So reviewers keep their concentration while reading smaller parts."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "Why should checklists be kept up to date?",
+  "back": "Outdated checklists miss current defect types and lose value for the type of work product reviewed."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "What psychological factor helps reviews succeed?",
+  "back": "Findings are handled objectively and constructively, with no blame placed on the author."
+ },
+ {
+  "domain": "ch3_review",
+  "front": "How do you compute total review effort in person-hours?",
+  "back": "Add each participant's time for individual review and for the meeting, for example 4 x 2.5 + 5 x 1.5 = 17.5."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Equivalence partitioning",
+  "back": "A black-box technique that divides data into partitions the test object should process alike, then covers each partition with at least one test."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Equivalence partition coverage formula",
+  "back": "Partitions exercised by at least one test divided by the total number of identified partitions, as a percentage."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Valid vs invalid equivalence partitions",
+  "back": "A valid partition holds values the test object should accept. An invalid partition holds values it should reject or handle as an error."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "How many values per partition are needed for 100 percent EP coverage?",
+  "back": "One value from each identified partition, valid and invalid, is enough."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Why do extra values from the same partition add no EP coverage?",
+  "back": "Coverage counts partitions, and all members of one partition are expected to behave the same way."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Source of equivalence partitions",
+  "back": "The test basis, such as requirements and specifications, so no knowledge of the code is needed."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Data that can be partitioned",
+  "back": "Inputs, outputs, internal values, time-related values and interface parameters."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Defect masking with invalid values",
+  "back": "Combining several invalid values in one test can let the first check hide the others, so invalid partitions are tested one at a time."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Boundary value analysis (BVA)",
+  "back": "A black-box technique that tests values at the edges of ordered partitions, where off-by-one and operator defects are most likely."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "When is BVA applicable?",
+  "back": "When the partitions are ordered, such as numeric or sequential data. Unordered sets like payment methods have no boundaries."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Two-value BVA",
+  "back": "For each boundary, the boundary value and its closest neighbour in the adjacent partition are tested."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Three-value BVA",
+  "back": "For each boundary, the boundary value and both of its neighbours are tested."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Two-value BVA test set for the range 10 to 20",
+  "back": "9, 10, 20 and 21."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Three-value BVA test set for the range 10 to 20",
+  "back": "9, 10, 11, 19, 20 and 21."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "BVA coverage formula",
+  "back": "Boundary values exercised divided by the total number of identified boundary values, as a percentage."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Difference in size between two-value and three-value BVA",
+  "back": "For one valid range, two-value needs four tests and three-value needs six, since it adds the two inner neighbours."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Why do defects cluster at boundaries?",
+  "back": "Programmers often write a wrong comparison operator or loop limit, such as less than instead of less than or equal to."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "BVA neighbour of a decimal boundary",
+  "back": "The closest valid step defined by the field precision, such as 0.1 away for one decimal place."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "BVA for an open-ended range such as 18 or older",
+  "back": "Only one boundary exists, so two-value BVA uses 17 and 18."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Which defect might two-value BVA miss?",
+  "back": "A fault at the first inner neighbour, such as wrongly rejecting the value next to the boundary, which three-value BVA would check."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Relationship of BVA and EP",
+  "back": "BVA extends EP by adding the edge values of ordered partitions to the partition-based test selection."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Number of two-value BVA values for n ordered partitions in a row",
+  "back": "Two values for each of the n minus 1 edges, so 2 times (n minus 1)."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Reading a test suite for EP coverage",
+  "back": "Map every test value to its partition, count the different partitions hit, and divide by all partitions."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Can 100 percent EP coverage prove a field correct?",
+  "back": "No, it only shows every identified partition was tried. Boundary defects and unidentified partitions can remain."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Value that exposes the fault age > 18 instead of age >= 18",
+  "back": "The boundary value 18, which the faulty code wrongly rejects."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Partition for sizes S and M priced the same",
+  "back": "They form one partition, since the specification treats them alike."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Typical black-box techniques in CTFL",
+  "back": "Equivalence partitioning, boundary value analysis, decision table testing and state transition testing."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Partitions for a field accepting 1 to 100 integers",
+  "back": "Three: below 1 (invalid), 1 to 100 (valid) and above 100 (invalid)."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Boundary values for a field accepting 1 to 100 (two-value)",
+  "back": "0, 1, 100 and 101."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Boundary values for a field accepting 1 to 100 (three-value)",
+  "back": "0, 1, 2, 99, 100 and 101."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Partitions for non-numeric input in a numeric field",
+  "back": "The non-numeric text forms its own invalid partition and needs its own test value."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Two tests with values from the same partition",
+  "back": "They are equivalent for EP, so one of them adds no partition coverage."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Choosing a representative value within a partition",
+  "back": "Any member can be used, since all members are expected to be processed in the same way."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Test count for 3 valid and 2 invalid partitions",
+  "back": "Five tests at minimum, one per partition."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Why are invalid partitions tested?",
+  "back": "To check that the test object rejects or handles wrong input correctly instead of failing or accepting it."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Three-value BVA versus risk",
+  "back": "It is stricter than two-value BVA and costs more tests, so it fits higher-risk fields."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Boundary of the rule fewer than 50 pieces",
+  "back": "The edge lies between 49 (free) and 50 (charged), so the two-value pair is 49 and 50."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "EP coverage of 1, 50, 75, 100 on a 1 to 100 field",
+  "back": "33 percent, because all four values lie in the single valid partition of three."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Two-value BVA for 0.01 to 999.99 euros",
+  "back": "0.00, 0.01, 999.99 and 1000.00."
+ },
+ {
+  "domain": "ch4_bb_ep_bva",
+  "front": "Independent inputs and EP tests",
+  "back": "One test can combine a partition from each input, so the minimum is the largest partition count of one input."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "How many rules does a full decision table with n Boolean conditions have?",
+  "back": "2 to the power n. For 3 conditions that is 8 rules, for 4 conditions 16."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What does one column (rule) of a decision table contain?",
+  "back": "A combination of values for the conditions and the actions that are expected for it. At least one test case is derived per rule."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "How is decision table coverage calculated?",
+  "back": "Number of rules exercised by at least one test case divided by the total number of feasible rules, times 100 percent."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What does a dash in a condition cell of a decision table mean?",
+  "back": "The condition is irrelevant for this rule, so its value does not change the actions. The cell stands for both true and false."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is an infeasible rule in a decision table?",
+  "back": "A combination of conditions that cannot occur in reality. It is marked and left out of the coverage calculation."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is the difference between a limited-entry and an extended-entry decision table?",
+  "back": "Limited entry uses Boolean values for conditions. Extended entry allows conditions with several values or ranges, such as low, medium, high."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "When can two rules of a decision table be merged?",
+  "back": "When they lead to the same actions and differ in exactly one condition. The differing condition becomes a dash."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What does it signal if two decision table rules have identical conditions but different actions?",
+  "back": "A contradiction in the specification. It has to be clarified with the stakeholders."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What does it signal if a combination of conditions has no specified action?",
+  "back": "An incomplete specification, a gap that should be clarified before the test cases are finalized."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "Where do conditions and actions appear in a decision table?",
+  "back": "Conditions are in the upper rows and actions in the lower rows. Each column is one rule."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "Which type of test technique is decision table testing?",
+  "back": "A black-box technique. Tests are derived from the specified behavior, not from the code."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "When is decision table testing especially useful?",
+  "back": "When the outcome depends on a combination of several conditions, such as business rules with interacting criteria."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "How many rules does a table have with two Boolean conditions and one three-valued condition?",
+  "back": "12 rules, the product 2 x 2 x 3."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "How many tests are the minimum for 100 percent decision table coverage?",
+  "back": "One per feasible rule, which means the number of rules in the table after removing infeasible ones."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What are the three kinds of coverage in state transition testing?",
+  "back": "All states coverage, valid transitions coverage (0-switch) and all transitions coverage."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "How is all states coverage calculated?",
+  "back": "Number of states visited by the tests divided by the total number of states, times 100 percent."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "How is valid transitions coverage calculated?",
+  "back": "Number of valid transitions executed divided by the total number of valid transitions, times 100 percent."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What does all transitions coverage require?",
+  "back": "Executing every valid transition and attempting every invalid one, so each state-event combination of the state table is exercised."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is the relationship between the three state transition coverage criteria?",
+  "back": "All transitions coverage guarantees valid transitions coverage, which guarantees all states coverage."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is another name for valid transitions coverage?",
+  "back": "0-switch coverage, since it covers single transitions."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What do the parts of a transition label event [guard] / action mean?",
+  "back": "The event triggers the transition, the guard is a condition that must be true, and the action is what the system does during the transition."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is a guard condition?",
+  "back": "A Boolean condition on a transition. The transition can only occur if the guard evaluates to true when the event happens."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is the difference between a state diagram and a state table?",
+  "back": "A diagram usually shows valid transitions only. A table has a cell for every state and event pair, so invalid transitions are visible."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is an invalid transition?",
+  "back": "A combination of state and event for which no transition is specified. The system should reject or ignore the event."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What does a state transition test case contain?",
+  "back": "The initial state, the sequence of events or inputs, and the expected states and outputs after each step."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What kind of test object suits state transition testing?",
+  "back": "A system whose behavior depends on its current state or event history, such as a workflow, a menu system or an embedded controller."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is a state in state transition testing?",
+  "back": "A condition of the test object that stays until an event changes it, and in which the system responds in a specific way."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is an event in a state transition model?",
+  "back": "A trigger such as a user input or a timer that can make the test object change its state."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "Can one state transition test case cover several transitions?",
+  "back": "Yes. A test case is a sequence of steps, so a single case can cover many transitions."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What does a failed attempt to trigger an invalid transition tell the tester?",
+  "back": "If the system accepts the event and changes state, it shows a failure, because the specified behavior is to reject it."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "A model has 6 valid and 4 invalid transitions. How many transitions need to be exercised for all transitions coverage?",
+  "back": "10, the 6 valid ones executed and the 4 invalid ones attempted."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "Which technique would you pick to check combinations of business rules, and which to check a workflow?",
+  "back": "Decision table testing for combinations of business rules, and state transition testing for a workflow that depends on states."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "Why does valid transitions coverage say nothing about how invalid events are handled?",
+  "back": "Because it executes valid transitions only. Invalid combinations are attempted only for all transitions coverage."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "What is the effect of adding one Boolean condition to a full decision table?",
+  "back": "The number of rules doubles, since each existing combination exists with the new condition true and false."
+ },
+ {
+  "domain": "ch4_bb_dt_st",
+  "front": "Why is a table with 5 conditions often collapsed?",
+  "back": "The full table would have 32 rules. Merging rules that lead to the same actions reduces the table and the number of tests."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is statement coverage?",
+  "back": "The percentage of executable statements in the test object that the tests have exercised: executed statements divided by all statements."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is branch coverage?",
+  "back": "The percentage of branches in the test object that the tests have exercised: exercised branches divided by all branches."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is a branch in a control flow graph?",
+  "back": "A transfer of control between two nodes of the graph. It can be conditional (from a decision) or unconditional."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is the coverage item in statement testing?",
+  "back": "An executable statement of the source code."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is the coverage item in branch testing?",
+  "back": "A branch, for example the true or the false outcome of a decision."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "How are statement coverage and branch coverage related?",
+  "back": "100 percent branch coverage guarantees 100 percent statement coverage. The reverse does not hold."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Which is stronger, statement coverage or branch coverage?",
+  "back": "Branch coverage, because it includes statement coverage and also the outcomes of the decisions."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Why does an if without an else still add two branches?",
+  "back": "The decision has a true outcome and a false outcome. The false outcome skips the then part and still counts as a branch."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Statement coverage formula",
+  "back": "Number of statements exercised divided by the total number of executable statements, times 100."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Branch coverage formula",
+  "back": "Number of branches exercised divided by the total number of branches, times 100."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "A unit has 40 statements and the tests run 30. What is the statement coverage?",
+  "back": "75 percent (30 divided by 40)."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "A unit has 20 branches and the tests exercise 15. What is the branch coverage?",
+  "back": "75 percent (15 divided by 20)."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "How many branches do three if statements without else parts contain?",
+  "back": "Six, because each decision has two outcomes."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "How many branches does a while loop condition have?",
+  "back": "Two: the condition is true when an iteration starts and false when the loop ends."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Can a coverage report show statement coverage 70 percent and branch coverage 100 percent?",
+  "back": "No. 100 percent branch coverage implies 100 percent statement coverage."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Can 100 percent statement coverage be reached with 60 percent branch coverage?",
+  "back": "Yes. Statements can all run while some decision outcomes, such as a missing else, stay unexercised."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is a white-box test technique?",
+  "back": "A technique that derives tests from the structure or implementation of the test object, such as statement or branch testing."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Name the test basis of white-box techniques.",
+  "back": "The code, the architecture, the detailed design or other information about the internal structure of the test object."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is a main strength of white-box testing?",
+  "back": "It takes the whole implementation into account, so defects can be found even when the specification is vague, outdated or incomplete."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is a main weakness of white-box testing?",
+  "back": "It may not detect defects of omission, because code that was never written leaves no coverage item."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Does 100 percent coverage mean the code has no defects?",
+  "back": "No. Coverage shows what was executed, not whether the results were checked or whether requirements are met."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What can coverage analysis reveal about code that is never executed?",
+  "back": "Dead or unreachable code and parts of the code that lack tests."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Can white-box techniques be used in static testing?",
+  "back": "Yes. For example a reviewer can do a dry run of the code, following it by hand with sample values."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "At which level are statement and branch coverage most often used?",
+  "back": "Component testing, although white-box thinking can be applied at all test levels."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What objective measure do white-box techniques provide?",
+  "back": "A coverage figure, which shows how much of the code the tests have exercised."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "A decision has two conditions joined by AND. What does branch coverage require?",
+  "back": "That the decision as a whole evaluates to true once and to false once, not every combination of the conditions."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is the minimum number of tests for 100 percent branch coverage of two sequential if statements without else?",
+  "back": "Two tests: one making both decisions true and one making both false."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Why is a missing else a risk when only statement coverage is used?",
+  "back": "The false outcome holds no statement, so statement coverage can reach 100 percent without ever testing it."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Why do coverage targets sometimes stay below 100 percent?",
+  "back": "Some statements, such as defensive error handling or dead code, are hard or impossible to reach, so a documented lower target is chosen."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What is the maximum branch coverage when a decision can never be true?",
+  "back": "The true outcome cannot be covered, so the maximum is below 100 percent, for example 50 percent for a single decision."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What does a coverage tool do?",
+  "back": "It instruments the code or monitors execution to record which statements or branches were exercised and reports the percentage."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "What does a tester do after a coverage report shows untested statements?",
+  "back": "Analyses why, then designs additional tests or asks for dead code to be removed."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Why do tests need expected results even when coverage is high?",
+  "back": "Coverage only shows what ran. Without checking results, wrong behaviour can pass unnoticed."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "A suite has 100 percent branch coverage but misses an unimplemented requirement. Why?",
+  "back": "White-box tests are based on existing code, so a defect of omission does not appear in any coverage item."
+ },
+ {
+  "domain": "ch4_white_box",
+  "front": "Which technique is chosen when 100 percent statement coverage is not enough?",
+  "back": "Branch testing, which demands the outcomes of every decision as well."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Error guessing",
+  "back": "An experience-based technique that anticipates errors, defects and failures from the tester's knowledge."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Knowledge used in error guessing",
+  "back": "Past behavior of the application, typical developer errors and failures seen in similar applications."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Fault attack",
+  "back": "A methodical form of error guessing using a list of possible errors, defects and failures to design tests."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Error categories for error guessing",
+  "back": "Input, output, logic, computation, interfaces and data."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Exploratory testing",
+  "back": "Tests are designed, executed and evaluated at the same time while the tester learns about the test object."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "When is exploratory testing especially useful?",
+  "back": "With few or inadequate specifications or significant time pressure, and as a complement to formal techniques."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Session-based testing",
+  "back": "Exploratory testing in a defined time-box, guided by a test charter and followed by a debriefing."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Test charter: example of a mission",
+  "back": "A short mission statement such as \"Explore the checkout with expired cards to find how payment errors are handled\", naming the target, the resources and the information sought."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Test session sheet",
+  "back": "A record of the steps followed and discoveries made during an exploratory session."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "What makes exploratory testing effective?",
+  "back": "An experienced tester with domain knowledge, curiosity, creativity and analytical skills."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Checklist-based testing",
+  "back": "Tests are designed and executed to cover test conditions taken from a checklist."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Checklist items: typical wording",
+  "back": "Often phrased as questions, each checkable separately and directly."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "What should not be on a checklist?",
+  "back": "Items checkable automatically, items suited as entry or exit criteria, and items that are too general."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Keeping a checklist useful",
+  "back": "Update it regularly from defect analysis, add entries for new high-severity defects and keep it short."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "High-level checklist effect",
+  "back": "More variability and possibly more coverage, but less repeatability."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "The 3 Cs of a user story",
+  "back": "Card, Conversation and Confirmation."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Card (3 Cs)",
+  "back": "The medium that describes the user story, such as an index card or an electronic board entry."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Conversation (3 Cs)",
+  "back": "Explains how the software will be used. It can be documented or verbal."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Confirmation (3 Cs)",
+  "back": "The acceptance criteria of the user story."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "INVEST",
+  "back": "A good user story is Independent, Negotiable, Valuable, Estimable, Small and Testable."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Common user story format",
+  "back": "As a [role], I want [goal], so that I can [business value]."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Perspectives in collaborative story writing",
+  "back": "Business, development and testing."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Acceptance criteria",
+  "back": "The conditions an implementation of a user story must meet to be accepted by stakeholders."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Purposes of acceptance criteria",
+  "back": "Define scope, reach consensus, describe positive and negative scenarios, base acceptance tests and support planning."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Two common acceptance criteria formats",
+  "back": "Scenario-oriented (Given/When/Then) and rule-oriented (verification list or input-output table)."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Given/When/Then",
+  "back": "Given is the precondition, When is the action or event, Then is the expected result."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "ATDD",
+  "back": "Acceptance test-driven development: a test-first approach creating test cases from acceptance criteria before implementation."
+ },
+ {
+  "domain": "ch4_erfahrung_kollab",
+  "front": "Order of test cases in ATDD",
+  "back": "Positive test cases first, then negative test cases, then non-functional characteristics."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Name the typical contents of a test plan.",
+  "back": "Context (scope, objectives, constraints, test basis), assumptions and constraints, stakeholders, communication, risk register, test approach, budget and schedule."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "What is the purpose of a test plan?",
+  "back": "It describes the test objectives, resources and activities needed to reach them, and is used to communicate with the team and stakeholders."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Test strategy versus test approach?",
+  "back": "The strategy is the general, often organization-wide description of the test process. The approach tailors the strategy to a specific project or release."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Tester contribution to release planning?",
+  "back": "Helping define testable user stories and acceptance criteria, performing project and quality risk analyses, estimating test effort, and identifying test levels and approach."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Tester contribution to iteration planning?",
+  "back": "Taking part in user story refinement, risk analysis and effort estimation, determining the testability of stories, and breaking stories into test tasks."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Entry criteria: definition and Agile equivalent.",
+  "back": "Preconditions that must be met before a test activity can start. In Agile they appear as the Definition of Ready."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Exit criteria: definition and Agile equivalent.",
+  "back": "Conditions that define when a test activity is complete. In Agile they appear as the Definition of Done."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Give four typical entry criteria.",
+  "back": "Availability of testable requirements or user stories, test environment, test tools and test data, and sufficient initial quality of the test object (for example passed smoke tests)."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Give typical exit criteria.",
+  "back": "Measures of thoroughness such as coverage, defect density or failed tests, plus completion criteria such as planned tests run and all found defects reported."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "What happens if testing starts without meeting entry criteria?",
+  "back": "The activity is likely to be more difficult, more time consuming, more costly and riskier."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "May testing end without meeting the exit criteria?",
+  "back": "Yes, under time or budget pressure, if stakeholders have reviewed and accepted the risk of going live without further testing."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Name the four factors that influence test effort.",
+  "back": "Product characteristics, development process characteristics, people characteristics and test results."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Give examples of product characteristics that influence test effort.",
+  "back": "Product risks, quality of the test basis, product size, complexity of the product domain, and requirements for quality characteristics."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Give examples of people characteristics that influence test effort.",
+  "back": "Skills and experience of the people involved, especially with similar products, and team cohesion and leadership."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Name the four estimation techniques of the syllabus.",
+  "back": "Ratio-based estimation, extrapolation, Wideband Delphi and three-point estimation."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Ratio-based estimation in one sentence.",
+  "back": "A metrics-based technique that applies a ratio between development and test effort taken from earlier projects to the new development estimate."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Extrapolation in one sentence.",
+  "back": "A metrics-based technique that measures effort in earlier iterations and projects the trend to estimate the remaining work."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Wideband Delphi in one sentence.",
+  "back": "An expert-based technique in which experts estimate independently, discuss differences and repeat until the estimates converge. Planning poker is a variant."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Three-point estimation formula for E.",
+  "back": "E = (a + 4m + b) / 6, where a is optimistic, m most likely and b pessimistic."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Standard deviation in three-point estimation.",
+  "back": "SD = (b - a) / 6. The interval E plus or minus SD describes the expected range."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Compute E for a = 6, m = 9, b = 18.",
+  "back": "E = (6 + 36 + 18) / 6 = 10."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Which two estimation techniques are metrics-based?",
+  "back": "Ratio-based estimation and extrapolation. Wideband Delphi and three-point estimation are expert-based."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Name the three test case prioritization strategies.",
+  "back": "Risk-based, coverage-based and requirements-based prioritization."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Risk-based prioritization of test cases.",
+  "back": "Test cases are ordered by the risk level of the product risks they cover, so the highest risks are tested first."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Coverage-based prioritization of test cases.",
+  "back": "Test cases are ordered by achieved coverage. In the additional variant each next test adds the most coverage not yet achieved."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Requirements-based prioritization of test cases.",
+  "back": "Test cases are ordered by the priorities of the requirements they trace to."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Which factors besides priority influence the execution order?",
+  "back": "Dependencies between test cases and the availability of resources such as tools, environments and people."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "If a high-risk test depends on a low-risk test, which runs first?",
+  "back": "The low-risk test, because the dependency has to be respected."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Risk level formula.",
+  "back": "Risk level = likelihood x impact."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "Why is test planning continuous?",
+  "back": "Monitoring feedback and changing risks require the plan to be adjusted throughout the product lifecycle."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "How is the test basis related to the test plan?",
+  "back": "It is the set of work products from which tests are derived, and it is named in the context part of the plan."
+ },
+ {
+  "domain": "ch5_planung_schaetzung",
+  "front": "What does the stakeholders part of a test plan contain?",
+  "back": "The roles and people with an interest in the testing, such as owners, users and operations staff."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Define risk in testing.",
+  "back": "A potential event, hazard, threat or situation that could cause an adverse effect. It is rated by likelihood and impact."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "How is risk level commonly calculated?",
+  "back": "Likelihood multiplied by impact, or another combination of the two."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Likelihood vs impact?",
+  "back": "Likelihood is the probability a risk becomes real. Impact is the harm or consequence if it does."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Product risk vs project risk?",
+  "back": "Product risk concerns the quality of the work product. Project risk concerns managing the project and its ability to reach its goals."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Give three examples of product risks.",
+  "back": "Wrong calculations, poor data integrity and insecure or hard-to-use functions."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Give three examples of project risks.",
+  "back": "Late test environment, lack of staff skills and a supplier that fails to deliver."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Two main activities of risk analysis?",
+  "back": "Risk identification and risk assessment."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Two main activities of risk control?",
+  "back": "Risk mitigation and risk monitoring."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "What is risk mitigation?",
+  "back": "Actions that reduce the likelihood or the impact of a risk."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "What is risk monitoring?",
+  "back": "Checking whether mitigation works and detecting new or changed risks."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "What is risk-based testing?",
+  "back": "An approach that uses product risk to prioritize and focus test effort, so that high-risk areas are tested earlier and deeper."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Main benefits of risk-based testing?",
+  "back": "Effort goes to the most important areas, serious defects are found early, and stakeholders get information about remaining risk."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "What is residual risk?",
+  "back": "The risk that remains after testing and other mitigation measures."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Qualitative vs quantitative risk assessment?",
+  "back": "Qualitative uses levels such as high, medium and low. Quantitative uses numbers such as probabilities and costs."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Why involve stakeholders in risk assessment?",
+  "back": "Different viewpoints give more balanced ratings of likelihood and impact."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Does risk-based testing remove all risk?",
+  "back": "No. Testing reduces risk and informs decisions, but cannot prove that no defects remain."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "How does risk influence the order of test execution?",
+  "back": "Tests covering the highest risks are run first, so serious problems are found early."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "What may be influenced by product risk analysis?",
+  "back": "The extent of testing, the test techniques used, the test types and the order of test activities."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Example of a supplier-related project risk.",
+  "back": "A third-party component or tool is delivered late or in poor quality."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Example of an organizational project risk.",
+  "back": "Delays in the delivery of work products, inaccurate estimates or cost-cutting."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Example of a technical project risk.",
+  "back": "Scope creep or poor tool support."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "When can a risk become an issue?",
+  "back": "When the risk event actually occurs, for example the environment is delivered late."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Why repeat risk analysis during a project?",
+  "back": "Conditions change, new risks appear and test results alter the likelihood estimates."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Which risk level combination demands the most attention?",
+  "back": "High likelihood combined with high impact."
+ },
+ {
+  "domain": "ch5_risiko",
+  "front": "Where is residual risk reported?",
+  "back": "In the test completion report, so stakeholders can decide about release."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Test monitoring",
+  "back": "Gathering information and comparing actual progress with the test plan, using the metrics defined in the plan."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Test control",
+  "back": "Guiding and taking corrective actions on the basis of monitoring information, such as re-prioritizing tests or changing the schedule."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Test completion",
+  "back": "Activities at a milestone such as release or iteration end: checking defects, creating the report, finalizing testware and collecting lessons learned."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Test progress report",
+  "back": "A regular report during testing with period, progress against plan, impediments and workarounds, metrics, new risks and next planned testing."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Test completion report",
+  "back": "A summary at a milestone with testing performed, deviations, quality against exit criteria, impediments, metrics, residual risks, unfixed defects and lessons learned."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Test execution progress formula",
+  "back": "Test cases executed divided by test cases planned, as a percentage. Blocked tests count as not executed."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Defect density",
+  "back": "Number of defects divided by the size of the component, for example defects per thousand lines of code."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Pass rate",
+  "back": "Test cases passed divided by test cases executed, as a percentage."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Requirements coverage",
+  "back": "Requirements covered by at least one executed test case divided by all requirements."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Product quality metric examples",
+  "back": "Availability, response time and mean time between failures of the system."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Project progress metric examples",
+  "back": "Task completion, resource usage and test effort."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Metric misuse danger",
+  "back": "People adapt their behaviour to a metric, so counts such as defects per tester can be inflated with trivial entries."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Burn-down chart",
+  "back": "Shows the remaining work in an iteration or release plotted against time."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Handling unresolved defects at completion",
+  "back": "Create change requests or product backlog items for them so that they are not lost."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Reason for collecting lessons learned",
+  "back": "To improve the test process and its maturity in later projects."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Where metrics and exit criteria are defined",
+  "back": "In the test plan."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Test control example",
+  "back": "Re-prioritizing tests after a risk occurs, or re-evaluating whether a reworked item meets its entry criteria."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Reading a low defect count with low execution",
+  "back": "It can mislead, since fewer executed tests find fewer defects, so the trend has to be read with execution progress."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Matching the status report to the audience",
+  "back": "Dashboards suit quick daily views, and business stakeholders need progress, quality and risks in business terms."
+ },
+ {
+  "domain": "ch5_ueberwachung_berichte",
+  "front": "Exit criteria not met at the planned date",
+  "back": "Discuss with stakeholders whether to extend testing or accept the remaining risk, and record the decision."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Configuration management in testing",
+  "back": "Ensures test items and testware are uniquely identified, version-controlled, tracked and related to each other so traceability is kept."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Why record builds and versions in test documentation?",
+  "back": "So results can be tied to the exact version tested and failures can be reproduced."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Baseline",
+  "back": "An agreed version of an item that serves as a basis for further work and changes only through a controlled process."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "CI/CD and configuration management",
+  "back": "Pipelines typically automate building, identifying and storing versions, which supports configuration management."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Purpose of a defect report",
+  "back": "Gives developers and others the information needed to identify and resolve the defect, lets managers track quality and suggests process improvements."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "List typical fields of a defect report.",
+  "back": "Identifier, title, date, author, test object and environment, context, description, expected and actual results, severity, priority, status and references."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Severity of a defect",
+  "back": "The degree of impact of the defect on the interests of stakeholders or on the requirements."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Priority of a defect",
+  "back": "The urgency with which the defect should be fixed, a business decision that can differ from severity."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Low severity but high priority: example",
+  "back": "A spelling error in the company name on a flagship home page: little technical impact, high visibility."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "High severity but low priority: example",
+  "back": "A crash in a rarely used function with a workaround and few affected users."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Defect status: awaiting confirmation testing",
+  "back": "The fix is delivered and the tester has still to re-run the failed test before the defect can be closed."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Defect status: re-opened",
+  "back": "The confirmation test failed again, so the defect is not resolved."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Defect status: rejected",
+  "back": "The report does not describe a real defect, for example the behavior matches the requirements."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Defect status: duplicate",
+  "back": "The report describes a defect already recorded under another identifier."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Defect status: deferred",
+  "back": "A real defect whose fix is postponed to a later release."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "False positive in defect reporting",
+  "back": "A report of a defect that is not real, for example caused by the test environment or a misunderstanding of requirements."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "What makes a good failure description?",
+  "back": "Steps to reproduce, observed versus expected result, environment and version, with logs or screenshots, stated factually."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "What does the 'context' field of a defect report hold?",
+  "back": "The test case, activity, lifecycle phase and technique or data in use when the failure occurred."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "Defect management workflow",
+  "back": "A process that handles anomalies from discovery through analysis, classification and fixing to closure, with defined rules and responsibilities."
+ },
+ {
+  "domain": "ch5_konfig_fehler",
+  "front": "How can defect data support process improvement?",
+  "back": "It reveals where defects are introduced and found, and which areas cluster defects, so earlier or targeted testing can be planned."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What does the test pyramid show?",
+  "back": "That tests differ in granularity: many small fast tests at the bottom, few large slow ones at the top."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What are the bottom-layer tests of the test pyramid like?",
+  "back": "Small, isolated and fast, checking a small piece of functionality, so many are needed."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What are the top-layer tests of the test pyramid like?",
+  "back": "Complex, high-level end-to-end tests that are slower and check large functionality, so few are needed."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What happens to granularity, isolation and speed higher in the pyramid?",
+  "back": "Granularity, isolation and execution speed all decrease."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "Name the three layers of the original test pyramid.",
+  "back": "Unit tests, service tests and UI tests."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What are the layers in another popular pyramid model?",
+  "back": "Unit (component), integration (component integration) and end-to-end tests."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What two dimensions define the testing quadrants?",
+  "back": "Business-facing or technology-facing, and supporting the team or critiquing the product."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What does quadrant Q1 contain?",
+  "back": "Technology-facing tests that support the team: component and component integration tests, automated in CI."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What does quadrant Q2 contain?",
+  "back": "Business-facing tests that support the team: functional tests, examples, user story tests, prototypes and API testing."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What does quadrant Q3 contain?",
+  "back": "Business-facing tests that critique the product: exploratory, usability and user acceptance testing, often manual."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "What does quadrant Q4 contain?",
+  "back": "Technology-facing tests that critique the product: smoke tests and non-functional tests except usability."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "Which quadrants are usually automated?",
+  "back": "Q1 and Q4, while Q2 can be manual or automated and Q3 is often manual."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "How do the test pyramid and testing quadrants differ?",
+  "back": "The pyramid addresses granularity and number of tests; the quadrants classify test types by audience and purpose."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "Why are many UI tests and few unit tests a problem?",
+  "back": "The suite is slow and costly to maintain, giving late feedback and harder fault location."
+ },
+ {
+  "domain": "ch5_pyramide_quadranten",
+  "front": "How long do 800 unit tests of 0.05 s and 40 UI tests of 90 s take?",
+  "back": "3,640 seconds: 40 for the unit tests plus 3,600 for the UI tests."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What are the main categories of test tools in the syllabus?",
+  "back": "Test management, static testing, test design and implementation, test execution and coverage, non-functional testing, DevOps, collaboration, and scalability and deployment standardization tools, plus any other tool that assists testing."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What do test management tools support?",
+  "back": "Management of the test process and work products, for example requirements, test cases, defects and configuration, together with traceability and reporting."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What do static testing tools support?",
+  "back": "Reviews and static analysis, which find defects in work products and code without executing the software."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What do test execution tools do?",
+  "back": "They run tests, replay scripts and compare actual results with expected results."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What do coverage tools measure?",
+  "back": "How much of the structure of the test object, such as statements or branches, was executed by the tests."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Give two examples of non-functional testing tools.",
+  "back": "A performance or load testing tool and a security or accessibility testing tool."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What is the role of DevOps tools in testing?",
+  "back": "They automate the build, test and deployment pipeline, for example in continuous integration and delivery."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What do collaboration tools do for testers?",
+  "back": "They support communication and information sharing, such as chat, wikis and task boards."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What do virtual machines and containers support in testing?",
+  "back": "Scalable, repeatable test environments and standardized deployment."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Is a spreadsheet a test tool?",
+  "back": "Yes, in the syllabus any tool that assists in testing, including a spreadsheet, counts as a test tool."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Name the benefits of test automation listed in the syllabus.",
+  "back": "Time saved on repetitive work, fewer simple human errors, more objective assessment, easier access to testing information, faster execution and feedback, and more time for testers to design better tests."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "How does automation reduce human error?",
+  "back": "Scripts repeat the same steps the same way every run, avoiding mistakes such as typing errors."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Name the risks of test automation listed in the syllabus.",
+  "back": "Unrealistic expectations, inaccurate effort estimates, using a tool where manual testing is better, relying too much on the tool, vendor dependency, abandoned open-source tools, incompatibility with the platform and non-compliance with regulations."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What is an unrealistic expectation about a test tool?",
+  "back": "Believing it will deliver large benefits quickly with little effort or that it will do more than it can."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Why is script maintenance a risk?",
+  "back": "Scripts break when the test object changes, and the effort to repair them is often underestimated."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What is the vendor dependency risk?",
+  "back": "The vendor may go out of business, retire the tool, sell it to another vendor or provide poor support."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What is the risk with open-source test tools?",
+  "back": "The project may be abandoned, or its components may need frequent updates."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Why can relying too much on a tool be harmful?",
+  "back": "A tool cannot replace critical thinking. Passing scripted checks does not mean the product is free of defects."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "When is manual testing the better choice than automation?",
+  "back": "For one-time tests, rapidly changing areas and tests that need human judgment, such as usability or exploratory testing."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Why run a pilot project before introducing a tool?",
+  "back": "To check fit with the process and to get realistic estimates of effort and benefit."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What does a test data preparation tool do?",
+  "back": "It creates or masks test data for use in testing, and belongs to test design and implementation tools."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What does a review support tool do?",
+  "back": "It helps reviewers comment on work products and track findings. It is a static testing tool."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Which tool category includes defect management?",
+  "back": "Test management tools."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "Why must tool compliance with regulations be checked?",
+  "back": "In regulated sectors a tool that does not meet the required standards can invalidate the evidence of testing."
+ },
+ {
+  "domain": "ch6_testwerkzeuge",
+  "front": "What kind of tests give the best return on automation?",
+  "back": "Stable tests that run often, such as regression suites for every build."
+ }
+]
